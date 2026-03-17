@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>His Confession - Lattafa</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:linear-gradient(120deg,#000,#111,#1a1a1a);
+height:100vh;
+overflow:hidden;
+color:white;
+}
+
+/* fondo partículas */
+
+.particle{
+position:absolute;
+width:4px;
+height:4px;
+background:white;
+border-radius:50%;
+opacity:0.3;
+animation:float 10s infinite linear;
+}
+
+@keyframes float{
+from{
+transform:translateY(100vh);
+}
+to{
+transform:translateY(-10vh);
+}
+}
+
+/* contenedor */
+
+.container{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+text-align:center;
+max-width:800px;
+}
+
+/* título */
+
+h1{
+font-size:70px;
+letter-spacing:6px;
+margin-bottom:20px;
+animation:fadeDown 1.5s ease;
+}
+
+@keyframes fadeDown{
+from{
+opacity:0;
+transform:translateY(-60px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.subtitle{
+font-size:22px;
+margin-bottom:40px;
+opacity:0;
+animation:fade 2s forwards;
+animation-delay:1s;
+}
+
+/* frasco */
+
+.bottle{
+width:200px;
+margin:auto;
+display:block;
+animation:floatBottle 4s ease-in-out infinite;
+}
+
+@keyframes floatBottle{
+0%{transform:translateY(0);}
+50%{transform:translateY(-20px);}
+100%{transform:translateY(0);}
+}
+
+/* botón */
+
+button{
+margin-top:40px;
+padding:18px 45px;
+font-size:20px;
+border:none;
+border-radius:40px;
+background:#caa84a;
+color:white;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+background:#e0bc57;
+box-shadow:0 0 20px #caa84a;
+}
+
+/* texto */
+
+.description{
+margin-top:30px;
+line-height:1.6;
+font-size:18px;
+opacity:0;
+animation:fade 2s forwards;
+animation-delay:1.5s;
+}
+
+@keyframes fade{
+to{opacity:1;}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- partículas -->
+
+<script>
+
+for(let i=0;i<40;i++){
+let p=document.createElement("div");
+p.className="particle";
+p.style.left=Math.random()*100+"%";
+p.style.animationDuration=(5+Math.random()*10)+"s";
+p.style.opacity=Math.random();
+document.body.appendChild(p);
+}
+
+</script>
+
+<div class="container">
+
+<h1>HIS CONFESSION</h1>
+
+<p class="subtitle">Una fragancia intensa y misteriosa</p>
+
+<img class="bottle"
+src="https://images.unsplash.com/photo-1615634260167-c8cdede054de"
+
+>
+
+<p class="description">
+Una creación sofisticada de Lattafa con notas de canela, lavanda,
+iris y vainilla. Diseñada para hombres que buscan una presencia
+elegante, seductora y memorable.
+</p>
+
+<button onclick="window.open('https://www.google.com/search?q=His+Confession+Lattafa+perfume')">
+Comprar Ahora
+</button>
+
+</div>
+
+</body>
+</html>
